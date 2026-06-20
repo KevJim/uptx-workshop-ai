@@ -1,0 +1,4 @@
+{
+  "files": [],
+  "references": [{ "path": "packages/ai" }, { "path": "packages/supabase" }, { "path": "apps/web" }]
+}
